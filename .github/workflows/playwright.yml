@@ -1,9 +1,9 @@
-# name: Playwright Tests
-# on:
-#   push:
-#     branches: [ feature/framework-setup ]
-#   pull_request:
-#     branches: [ feature/framework-setup ]
+ name: Playwright Tests
+ on:
+   push:
+    branches: [ feature/framework-setup ]
+   pull_request:
+   branches: [ feature/framework-setup ]
 jobs:
   test:
     timeout-minutes: 60
