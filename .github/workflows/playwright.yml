@@ -1,13 +1,10 @@
- name: Playwright Tests
-
- on:
-   push:
-     branches:
-       - feature/framework-setup
-   pull_request:
-     branches:
-       - feature/framework-setup
-
+name: Playwright Tests for Udemy Course
+on:
+  push:
+    branches: [ feature/framework-setup ]
+  pull_request:
+    branches: [ feature/framework-setup ]
+  workflow_dispatch:
 jobs:
   test:
     timeout-minutes: 60
