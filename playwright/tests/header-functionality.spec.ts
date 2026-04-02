@@ -1,6 +1,4 @@
 import { test, expect } from '@/playwright/fixtures/index.fixtures';
-import 'dotenv/config';
-
 const secrets: NodeJS.ProcessEnv = process.env;
 
 test.describe('Header Functionality', () => {

@@ -1,5 +1,4 @@
 import { test, expect } from '@/playwright/fixtures/index.fixtures';
-import 'dotenv/config'
 import assertions from '@/playwright/data/assertions.json';
 
 const secrets: NodeJS.ProcessEnv = process.env;
