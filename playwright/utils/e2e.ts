@@ -1,9 +1,9 @@
-import { Page, test, expect } from '@playwright/test';
-import { LoginPage } from '@/playwright/pages/login';
-import { ProductsPage } from '@pages/products';
-import { HeaderPage } from '@pages/header';
-import { CartPage } from '@pages/cart';
-import { CheckoutPage } from '@pages/checkout';
+import {expect, Page, test} from '@playwright/test';
+import {LoginPage} from '@/playwright/pages/login';
+import {ProductsPage} from '@pages/products';
+import {HeaderPage} from '@pages/header';
+import {CartPage} from '@pages/cart';
+import {CheckoutPage} from '@pages/checkout';
 
 import paymentInformation from '@/playwright/data/payment-information.json';
 

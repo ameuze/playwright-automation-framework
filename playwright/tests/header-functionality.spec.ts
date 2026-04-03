@@ -1,4 +1,5 @@
-import { test, expect } from '@/playwright/fixtures/index.fixtures';
+import {expect, test} from '@/playwright/fixtures/index.fixtures';
+
 const secrets: NodeJS.ProcessEnv = process.env;
 
 test.describe('Header Functionality', () => {
