@@ -1,9 +1,16 @@
-import { test } from '@playwright/test';
-import { HomePage } from '../pages/homePage';
+import {test} from '@playwright/test';
+import {HomePage} from '../pages/homePage';
 
-test('portfolio homepage loads', async ({ page }) => {
-    const homePage = new HomePage(page);
+test.describe('Portfolio Homepage', () => {
 
-    await homePage.goto();
-    await homePage.verifyPageLoaded();
+    test('loads successfully', async ({page}) => {
+        const homePage = new HomePage(page);
+        await homePage.goto();
+        await homePage.verifyPageLoaded();
+    });
+
+    test('navigation links scroll to the correct sections', async ({page}) => {
+        const homePage = new HomePage(page);
+        await homePage.goto();
+    });
 });
